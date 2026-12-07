@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的个人主页</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部横幅：Logo + 站名 -->
+  <header class="banner">
+    <div class="logo">小小</div>
+    <h1>小小的家</h1>
+    <p>欢迎来到我的个人网站 · 记录学习与生活的点滴</p>
+  </header>
+
+  <!-- 主导航（相对路径指向 pages 目录下的分页） -->
+  <nav class="nav">
+    <a href="index.html" class="active">首页</a>
+    <a href="pages/jianjie.html">个人简介</a>
+    <a href="pages/donghua.html">动画作品</a>
+    <a href="pages/xiangce.html">我的相册</a>
+    <a href="pages/xuexi.html">学习心得</a>
+    <a href="pages/letter.html">写信给我</a>
+  </nav>
+
+  <!-- 首页欢迎主视觉 -->
+  <section class="hero">
+    <h2>有朋自远方来，不亦乐乎！</h2>
+    <div class="welcome">欢迎参观</div>
+  </section>
+
+  <!-- 简介 + 最新动态两栏 -->
+  <div class="container">
+    <div class="content">
+      <aside class="sidebar">
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="pages/jianjie.html">个人简介</a></li>
+          <li><a href="pages/donghua.html">动画作品</a></li>
+          <li><a href="pages/xiangce.html">我的相册</a></li>
+          <li><a href="pages/xuexi.html">学习心得</a></li>
+          <li><a href="pages/letter.html">写信给我</a></li>
+        </ul>
+      </aside>
+
+      <div class="main">
+        <h2>关于本站</h2>
+        <p>这是一个用 HTML 与 CSS 手工搭建的个人主页，包含个人简介、动画作品、我的相册、学习心得和留言联系等栏目。页面之间全部使用相对路径链接，便于整体打包后部署到 GitHub Pages。</p>
+        <p>本站主题积极向上，图文并茂，用于展示我在计算机基础课程设计中的学习成果。你可以通过上方导航栏或左侧栏目进入各个分页浏览。</p>
+        <p>如果你想和我交流，欢迎进入「写信给我」页面，通过邮件与我联系。</p>
+      </div>
+    </div>
+
+    <!-- 栏目卡片预览 -->
+    <div class="grid">
+      <div class="card">
+        <div class="thumb" style="background:#0067C3;">简介</div>
+        <div class="body">
+          <h3>个人简介</h3>
+          <p>了解我的个人概况、联系方式、个人能力与教育背景。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb" style="background:#e08a00;">动画</div>
+        <div class="body">
+          <h3>动画作品</h3>
+          <p>收录我制作的地球、气球、光线掠过等小动画作品。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb" style="background:#2aa84a;">相册</div>
+        <div class="body">
+          <h3>我的相册</h3>
+          <p>分享我的小猫、爱好与喜爱的明星等生活照片。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚：版权 + 日期 + 邮件链接 -->
+  <footer class="footer">
+    Copyright &copy; 2008 小小 版权所有 &nbsp;|&nbsp;
+    <a href="mailto:ggg@163.com">ggg@163.com</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,249 @@
+/* ==========================================================
+   个人网站共享样式 style.css
+   配色：主色 #0067C3（蓝）  导航 #FF0000（红）  背景浅灰
+   ========================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Microsoft YaHei", "微软雅黑", "楷体", sans-serif;
+  font-size: 14px;
+  color: #000;
+  background: #eef1f5;
+  line-height: 1.7;
+}
+
+/* ---------- 顶部横幅 ---------- */
+.banner {
+  background: linear-gradient(135deg, #0067C3 0%, #1a86e0 100%);
+  color: #fff;
+  text-align: center;
+  padding: 34px 16px;
+}
+
+.banner .logo {
+  display: inline-block;
+  width: 130px;
+  height: 130px;
+  line-height: 130px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.banner h1 {
+  font-size: 30px;
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+}
+
+.banner p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* ---------- 导航栏 ---------- */
+.nav {
+  background: #ff0000;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav a {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 12px 22px;
+  transition: background 0.2s;
+}
+
+.nav a:hover,
+.nav a.active {
+  background: #c70000;
+}
+
+/* ---------- 主体容器 ---------- */
+.container {
+  max-width: 1000px;
+  margin: 24px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* 首页欢迎区 */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #0067C3;
+  color: #fff;
+}
+
+.hero h2 {
+  font-family: "楷体", serif;
+  font-size: 40px;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.hero .welcome {
+  color: #ffd9d9;
+  font-size: 22px;
+}
+
+/* 内容区两栏 */
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 24px;
+}
+
+.sidebar {
+  flex: 1 1 220px;
+  background: #f4f8fc;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.sidebar h3 {
+  color: #0067C3;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #0067C3;
+  padding-bottom: 6px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin: 8px 0;
+}
+
+.sidebar ul li a {
+  color: #333;
+  text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+  color: #0067C3;
+}
+
+.main {
+  flex: 3 1 500px;
+}
+
+.main h2 {
+  color: #0067C3;
+  margin-bottom: 14px;
+}
+
+.main p {
+  margin-bottom: 12px;
+  text-align: justify;
+}
+
+/* ---------- 卡片网格 ---------- */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 24px;
+}
+
+.card {
+  flex: 1 1 260px;
+  border: 1px solid #e3e8ee;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card .thumb {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.card .body {
+  padding: 16px;
+}
+
+.card .body h3 {
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.card .body p {
+  color: #555;
+}
+
+/* 分页按钮 */
+.pager {
+  text-align: center;
+  padding: 18px;
+}
+
+.pager a {
+  display: inline-block;
+  margin: 0 8px;
+  padding: 8px 18px;
+  background: #0067C3;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.pager a:hover {
+  background: #0054a0;
+}
+
+/* ---------- 页脚 ---------- */
+.footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 18px;
+  font-size: 13px;
+}
+
+.footer a {
+  color: #9fd0ff;
+  text-decoration: none;
+}
+
+/* 锚点目录 */
+.anchor-list {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+.anchor-list a {
+  color: #0067C3;
+  text-decoration: none;
+}
+
+section.anchor {
+  margin-bottom: 28px;
+}

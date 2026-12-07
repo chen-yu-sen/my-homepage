@@ -1,0 +1,12 @@
+请将自己的素材放入本目录，建议文件名对应教程：
+
+- logo.jpg        站点标志（140×140 左右）
+- ban.swf / ban.jpg  顶部横幅图或动画
+- mao.jpg         我的小猫
+- qiang.jpg       我的爱好
+- star.jpg        我喜爱的明星
+- diqiu.swf       地球动画
+- qiqiu.swf       气球动画
+- guangxian.swf   光线掠过动画
+
+当前页面使用 CSS 色块占位，替换为真实图片后在对应卡片的 .thumb 中改为 <img> 引用即可。
